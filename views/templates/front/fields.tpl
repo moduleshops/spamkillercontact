@@ -5,7 +5,7 @@
  * @copyright ModuleShops.com
  * @license   https://opensource.org/licenses/AFL-3.0 Academic Free License 3.0 (AFL-3.0)
  *}
-<div class="skc-hp-wrap" aria-hidden="true">
+<div class="skc-hp-wrap" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden">
   <label for="skc-{$skc_hp|escape:'html':'UTF-8'}">Website</label>
   <input type="text" id="skc-{$skc_hp|escape:'html':'UTF-8'}" name="{$skc_hp|escape:'html':'UTF-8'}" value="" autocomplete="off" tabindex="-1">
 </div>
